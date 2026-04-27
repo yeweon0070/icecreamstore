@@ -1,0 +1,258 @@
+
+section {
+    background-color: #F5EDD8;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:large;
+}
+
+.other {
+    /*background-color: red;*/
+    width:27vw;
+	height: 70vh;
+	position: absolute;
+    top:0;
+    left:0;
+    z-index: -1;    
+}
+.other article {
+
+}
+.stick {
+	background-color:#FAC87D;
+	position: absolute;
+	width: 40%;
+	height:15%;
+	left:0%;
+}
+.bag {
+	background-color: #5A5B56;
+	position: absolute;
+	width: 60%;
+	right: 0;
+	height: 40%;
+	top:0;
+	color: white;
+}
+.post{
+	background-color: #FADA8E;
+	position: absolute;
+	top:15%;
+	left:10%;
+	width: 30%;
+	height: 20%;
+	border-radius: 50%;
+
+
+}
+.tissu{
+	background-color: #FAD5B4;
+	position: absolute;
+	top:45%;
+	right: 10%;
+	width: 50%;
+	height: 15%;
+	border-radius: 20%;
+}
+.counter {
+    /*background-color: orange;*/
+    width:45vw;
+	height: 70vh;
+	position: absolute;
+    top:0;
+    left: 27vw;
+    z-index: -1;
+
+}
+.counter article {
+
+}
+
+.purchase{
+	/*background-color: yellowgreen;*/
+	width:28vw;
+	height: 70vh;
+	position: absolute;
+    top:0;
+    right: 0;
+    z-index: -1;
+
+ }
+ .purchase article {
+
+ }
+ .tissu2 {
+ 	background-color:#FF895A;
+ 	width: 76%;
+ 	height: 10%;
+ 	z-index: -1;
+ }
+ .gum {
+ 	background-color: #FF9D6E;
+ 	width: 76%;
+ 	height: 10%;
+ 	z-index: -1;
+ }
+ .jelly{
+ 	background-color: 	#FFB182;
+ 	position: absolute;
+ 	left:10%;
+ 	width: 25%;
+ 	height: 25%;
+ 	top:20%;
+ 	
+ }
+ .choco{
+ 	background-color: #B6694B;
+ 	position: absolute;
+ 	left: 20%;
+ 	width: 25%;
+ 	height: 16%;
+ 	left: 35%;
+ 	z-index: -1;
+}
+.jelly1{
+	background-color: #FFBB8C;
+	position: absolute;
+	width: 20%;
+	height: 25%;
+	left: 40%;
+	top:36%;
+	z-index: -1;
+}
+.hi{
+	background-color: #FFB788;
+	position: absolute;
+	width: 8%;
+	height: 60%;
+	right: 0%;
+	top:20%;
+}
+.men{
+	background-color: #FFCB9C;
+	position: absolute;
+	width: 8%;
+	height: 60%;
+	right: 8%;
+	top:20%;
+}
+.my{
+	background-color: #FFA374;
+	position: absolute;
+	width: 8%;
+	height: 60%;
+	right: 16%;
+	top:20%;
+}
+.chocoba{
+	background-color: #D77D32;
+	position: absolute;
+	left: 60%;
+	height: 16%;
+	width: 16%;
+	font-size: 15px;
+}
+.schocoba{
+	background-color: #C2722E;
+	position: absolute;
+	left: 60%;
+	height: 16%;
+	top: 50%;
+	width: 16%;
+	font-size: 15px;
+}
+.candy{
+	background-color: #EBA55A;
+	position: absolute;
+	left: 60%;
+	top: 35%;
+	height: 16%;
+	width: 16%;
+}
+.cctv{
+	background-color: #D6D1C5;
+	position: absolute;
+	left: 10%;
+	bottom: 20%;
+	width: 20%;
+	height: 15%;
+	transform: rotate(45deg);
+}
+.count {
+  	background-color: #D9BDA9;
+  	position: absolute;
+  	width: 100%;
+  	height: 47%;
+	top:0;
+}
+.paper {
+	background-color: whitesmoke;
+	position: absolute;
+	width: 41%;
+	height: 41%;
+	bottom: 5%;
+	left: 25%;
+
+}
+.move{
+	background-color: #C9C5BB;
+	width:100vw;
+	height: 30vh;
+	position: absolute;
+    bottom:0;
+    left:0;
+    z-index: -1;
+
+}
+.move article {
+
+}
+.carpet {
+	background-color: #4D4C54;
+	position: absolute;
+	width: 50%;
+	height: 100%;
+	left: 30%;
+	z-index: -1;
+	color: white;
+}
+.strash {
+	background-color: rgb(164, 174, 176);
+	position: absolute;
+	width: 10%;
+	height: 60%;
+	bottom:0%;
+	right: 15%;
+}
+.ltrash {
+	background-color:#5A5C6E;
+	position: absolute;
+	right: 0;
+	width: 15%;
+	height: 100%;
+	z-index: -1;
+	color: white;
+}
+h1 {
+	color: #C08367;
+	position: absolute;
+    left:10px;
+    top: 65%;
+    font-size: 20px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
